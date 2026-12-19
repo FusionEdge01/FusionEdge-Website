@@ -1,32 +1,119 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy policy · I am Boss VR · Fusion Edge Games</title>
-<meta name="robots" content="noindex,nofollow">
-<style>
-*{box-sizing:border-box}body{margin:0;background:#f5f6f9;color:#182134;font:17px/1.62 system-ui,sans-serif}header{background:#0a1733;color:white;border-bottom:6px solid #ffc328}header div,main,footer{max-width:790px;margin:auto;padding:32px clamp(21px,5vw,56px)}header div{padding-block:40px}header p{font-size:13px;font-weight:800;letter-spacing:.14em;color:#ffcb35;margin:0}h1{font-size:clamp(35px,6vw,54px);line-height:1.08;letter-spacing:-.045em;margin:.3em 0 0}main{background:white;padding-bottom:60px}h2{font-size:23px;line-height:1.25;letter-spacing:-.02em;margin-top:1.6em}li{margin:.64em 0}a{color:#1454a9;text-underline-offset:3px;overflow-wrap:anywhere}aside{background:#fff0c1;padding:18px 22px;border-left:4px solid #efa921}mark{background:#fff2bd}footer{font-size:14px;color:#475877}.email{display:inline-block;background:#102754;color:white;font-weight:700;padding:13px 19px;border-radius:8px}small{color:#4b5976}
-@media print{body{background:white}header,header p{color:#171c29}a{color:inherit}}
-</style></head><body><header><div><p>FUSION EDGE GAMES &nbsp; / &nbsp; I AM BOSS VR</p><h1>Privacy policy</h1></div></header>
-<main><aside><strong>Internal draft. Do not publish yet.</strong><br>Confirm the release build’s data flows and the studio’s practices. Resolve all highlighted text, set an effective date, remove this notice and the noindex tag, then get the policy approved for publication.</aside>
-<p><strong>Effective date</strong> &nbsp; <mark>[Insert date of publication]</mark></p>
-<p>This policy explains how Fusion Edge Games handles information when you play <strong>I am Boss VR</strong> on Meta Quest or ask us for help. Questions and requests can be sent to <a href="mailto:talhagamedev01@gmail.com">talhagamedev01@gmail.com</a>.</p>
-<h2>Playing the game</h2>
-<p>The game uses headset and controller positions, movement and button input to draw your view, move your virtual hands and respond when you interact with the office. It also processes game events such as points, object collisions and completed activities.</p>
-<p>The game saves your high score and tutorial completion in local app preferences so that they are available when you return. <mark>[Confirm any other saved fields, whether Meta backup or cloud saves are enabled, local retention and the tested reset or deletion steps.]</mark></p>
-<p><mark>[For each category above, confirm which data stays on the headset, what leaves it, the recipient and purpose, any identifiers attached, and how long it is kept. Verify any additional sensor or spatial data use.]</mark></p>
-<h2>Platform services and diagnostics</h2>
-<p>Meta operates the store, account and checkout services. Its own privacy information explains how it handles information for those services. <a href="https://www.meta.com/privacy/policy/">Read Meta’s privacy policy</a>.</p>
-<p><mark>[List actual Meta permissions and data received by the studio, including platform identifiers, entitlement or purchase information and reports if applicable. Identify the purposes and retention time for each.]</mark></p>
-<p><mark>[Check production network traffic and SDK settings, including Unity engine diagnostics. Describe any device details, crash reports, performance information, identifiers, analytics or advertising, who receives them, why, and how long they are retained. State verified exclusions clearly.]</mark></p>
-<h2>Contacting the studio</h2>
-<p>When you email us, we receive your address and whatever details you include in the message. We use these details to respond to the request and investigate reported problems. Please leave out passwords, payment details and private information about other people.</p>
-<p><mark>[Confirm who can access the support mailbox, the email service provider, retention after resolution and how attachments and backups are deleted.]</mark></p>
-<h2>Sharing and retention</h2>
-<p><mark>[Describe any other service providers, disclosure for legal or safety reasons, transfers outside the player’s region and safeguards, sale or targeted advertising practices, the applicable grounds for processing, and retention criteria or deletion periods. Remove items that do not apply after verification.]</mark></p>
-<h2>Questions, access and deletion</h2>
-<p>To request access, correction or deletion of information held by Fusion Edge Games, email <a href="mailto:talhagamedev01@gmail.com?subject=I%20am%20Boss%20VR%20privacy%20request">talhagamedev01@gmail.com</a> with “I am Boss VR privacy request” as your subject. Tell us what you would like us to do and which email address you used when contacting us. We may need to confirm that the information belongs to you.</p>
-<p>If your request involves local progress, ask us for help with clearing it on your headset. For Meta account or purchase information controlled by Meta, use <a href="https://www.meta.com/help/quest/">Meta Quest support</a>.</p>
-<p><mark>[Verify the request process, identity checks, applicable time frames, deletion exceptions and additional rights or complaint routes in each release region.]</mark></p>
-<h2>Age and audience</h2>
-<p><mark>[Insert the verified audience, any applicable parental process, how the studio handles data from children and how a parent or guardian can request its removal. Align with the actual game and audience declaration.]</mark></p>
-<h2>Updates and contact</h2>
-<p>When this policy changes, we will post the revised policy here and update its effective date. Contact Fusion Edge Games at <a href="mailto:talhagamedev01@gmail.com">talhagamedev01@gmail.com</a>.</p>
-<p><mark>[Confirm the legal operator, business address and any regional representative or additional notices required for the release territories.]</mark></p></main><footer>Fusion Edge Games &nbsp; · &nbsp; <a href="mailto:talhagamedev01@gmail.com">talhagamedev01@gmail.com</a></footer></body></html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy for I am Boss VR</title>
+
+    <meta name="description" content="How Fusion Edge Games handles information when you play I am Boss VR on Meta Quest or contact the studio." />
+    <meta name="theme-color" content="#0a0b14" />
+    <meta name="robots" content="noindex,nofollow" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="icon" type="image/png" href="source/logo.png">
+    <link rel="stylesheet" href="privacy-policy.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container nav">
+            <div class="logo" aria-hidden="true"></div>
+            <div>I am Boss VR &mdash; Privacy Policy</div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+
+            <h1>Privacy Policy</h1>
+
+            <div class="subtitle">
+                Internal draft &middot; Effective date pending<br>
+                I am Boss VR on Meta Quest
+            </div>
+
+            <div class="panel">
+                <p>
+                    This policy explains how Fusion Edge Games handles information when you play
+                    <strong>I am Boss VR</strong> on Meta Quest or ask us for help.
+                    For privacy questions or requests, <a href="#contact">contact the studio</a>.
+                </p>
+            </div>
+
+            <section class="panel">
+                <h2>1. Playing the Game</h2>
+                <p>
+                    The game uses headset and controller positions, movement and button input to draw your view,
+                    move your virtual hands and respond when you interact with the office. It also processes
+                    game events such as points, object collisions and completed activities.
+                </p>
+                <p>
+                    The game saves your high score and tutorial completion in local app preferences
+                    so that they are available when you return.
+                </p>
+            </section>
+
+            <section class="panel">
+                <h2>2. Meta Quest Services</h2>
+                <p>
+                    Meta operates the store, account and checkout services.
+                    <a href="https://www.meta.com/privacy/policy/">Meta’s privacy policy</a>
+                    explains how it handles information for those services.
+                </p>
+            </section>
+
+            <section class="panel">
+                <h2>3. Support Emails</h2>
+                <p>
+                    When you email us, we receive your address and whatever details you include in the message.
+                    We use these details to respond to the request and investigate reported problems.
+                    Please leave out passwords, payment details and private information about other people.
+                </p>
+            </section>
+
+            <section class="panel">
+                <h2>4. Access, Correction and Deletion</h2>
+                <p>
+                    To access, correct or delete information held by Fusion Edge Games,
+                    <a href="mailto:talhagamedev01@gmail.com?subject=I%20am%20Boss%20VR%20privacy%20request">email a privacy request</a>.
+                    Tell us what you would like us to do and which email address you used when contacting us.
+                    We may need to confirm that the information belongs to you.
+                </p>
+                <p>
+                    If your request involves local progress, ask us for help with clearing it on your headset.
+                    For Meta account or purchase information controlled by Meta, use
+                    <a href="https://www.meta.com/help/quest/">Meta Quest support</a>.
+                </p>
+            </section>
+
+            <section class="panel">
+                <h2>5. Changes to This Policy</h2>
+                <p>
+                    When this policy changes, we will post the revised policy here and update its effective date.
+                </p>
+            </section>
+
+            <section class="panel" id="contact">
+                <h2>6. Contact Information</h2>
+                <p>
+                    For privacy questions or requests, email Fusion Edge Games at
+                    <a href="mailto:talhagamedev01@gmail.com?subject=I%20am%20Boss%20VR%20privacy%20request">talhagamedev01@gmail.com</a>.
+                    Use the subject “I am Boss VR privacy request”.
+                </p>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            &copy; Fusion Edge Games. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
