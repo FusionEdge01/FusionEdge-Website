@@ -1,0 +1,17 @@
+FusionEdge Games Meta cover
+Created with the built-in image generation tool.
+
+Reference files in order
+1. public/source/logo.png
+2. public/source/i-am-boss-vr.webp
+3. public/source/cricket-world.webp
+
+Generation prompt
+Create a finished ultra-wide, full-bleed panoramic Meta profile cover for FusionEdge Games, an independent VR game studio. Landscape 3:1, the widest possible horizontal canvas. Design for a final 3000 by 900 crop across the middle. Absolutely no borders or letterboxing.
+Image 1 is the studio's exact silver and cyan FE emblem. Preserve its distinctive angular interlocking letterforms and three detached cyan facets faithfully. Image 2 is a character reference for the smiling moustached boss ONLY. Image 3 is a reference for the first-person cricket action on its right side ONLY. Ignore both game title treatments and every word in the game references.
+One cohesive polished 3D illustrated game key art panorama. Across the whole image, sweep from the cyan-lit high-rise office on the left through a rich inky midnight blue unbroken center to a luminous blue-violet cricket stadium at dusk on the right. A few curling airborne white sheets and cinematic trails of cool light carry the eye from the edges toward the center. Professional art direction, fresh saturated colors, punchy warm highlights on the subjects against cool rim light, refined soft depth of field, detailed dimensional materials. Keep background secondary, uncluttered.
+Left quarter: a large lively waist-up closeup of the boss from image 2, with exactly his high swept grey hair, curved black handlebar moustache, raised eyebrow, navy suit, red tie and gold watch. He grins toward the right and points at his watch with one finger. Keep top of hair well inside frame and his eyes about 40% down the image. Right quarter: a dramatic first-person cricket shot like image 3, large red leather cricket ball with clearly stitched curved seam frozen in flight just inches from the flat willow blade of a diagonally rising cricket bat held in a white padded batting glove at the bottom right. Floodlights, packed stands, a strip of green pitch in the distance, a few flying golden flecks. No additional character. Balance both sides.
+Center: Deep clean navy negative space behind a sharp, iconic studio lockup, carefully centered. On top place the exact silver and cyan FE emblem from image 1, medium size, with subtle depth, occupying about 32 percent of canvas height. Below it typeset exactly "FUSIONEDGE" in one strong line of bold, slightly forward-slanted wide geometric tech sans capitals, FUSION in icy white, EDGE in bright cyan, tightly kerned as one word. Under that place "G A M E S" in smaller widely tracked white capitals. The brand name must be instantly readable at thumbnail size, span roughly 44% of total width. Keep all branding within the central 65 percent of the canvas height, including generous headroom and footroom. No other text, slogans, logos, badges, frames, UI, watermarks, or divider lines.
+
+Export
+The original 2172 × 724 image was cropped from the bottom and resampled at the original proportions to 3000 × 900 px. Both files show the same artwork.
