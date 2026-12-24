@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>FusionEdge Games — Mobile &amp; Meta Quest Games</title>
-    <meta name="description" content="Watch the I am Boss VR extended trailer and explore Cricket World, Fidget Master, Sort My Potion, Cycle Evolve and Mini Games from FusionEdge Games.">
+    <meta name="description" content="Watch the Caught Slacking! Office Boss Simulator extended trailer and explore Cricket World, Fidget Master, Sort My Potion, Cycle Evolve and Mini Games from FusionEdge Games.">
     <meta name="theme-color" content="#070914">
     <link rel="icon" type="image/png" href="source/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -37,19 +37,20 @@
         <section class="container hero" aria-labelledby="featured-title">
             <div class="intro">
                 <div class="eyebrow"><span class="dot"></span>Coming to Meta Quest</div>
-                <h1 id="featured-title">I am Boss <span class="gradient-text">VR</span></h1>
+                <h1 id="featured-title">Caught Slacking! <span class="gradient-text">Office Boss Simulator</span></h1>
                 <p class="lead">
                     Everyone starts typing the second you walk in. Catch a sneaky phone break,
                     call a meeting and find out how much that vase was worth in this single-player VR office comedy.
                 </p>
                 <div class="actions">
-                    <a class="btn primary preview" href="https://www.youtube.com/watch?v=J1QqlBr1Fas" target="_blank" rel="noopener">
+                    <a class="btn primary" href="https://www.meta.com/experiences/1596824700169707/" target="_blank" rel="noopener">Pre-order on Meta Horizon Store</a>
+                    <a class="btn preview" href="https://www.youtube.com/watch?v=J1QqlBr1Fas" target="_blank" rel="noopener">
                         <span class="play" aria-hidden="true"></span>Watch trailer
                     </a>
                     <a class="btn" href="#games">All games <span aria-hidden="true">↓</span></a>
                 </div>
             </div>
-            <a class="feature-art preview" href="https://www.youtube.com/watch?v=J1QqlBr1Fas" target="_blank" rel="noopener" aria-label="Play the I am Boss VR extended trailer on YouTube">
+            <a class="feature-art preview" href="https://www.youtube.com/watch?v=J1QqlBr1Fas" target="_blank" rel="noopener" aria-label="Play the Caught Slacking! Office Boss Simulator extended trailer on YouTube">
                 <img src="source/i-am-boss-vr.webp" width="2560" height="1440" fetchpriority="high" alt="The boss points to his watch as an employee drops his coffee and checks his phone.">
                 <span class="duration"><span class="play" aria-hidden="true"></span>1:30</span>
             </a>
@@ -131,11 +132,12 @@
                 </article>
 
                 <article class="game" data-platforms="quest" id="i-am-boss-vr">
-                    <img class="thumb" src="source/i-am-boss-vr.webp" width="2560" height="1440" loading="lazy" alt="I am Boss VR cover art.">
+                    <img class="thumb" src="source/i-am-boss-vr.webp" width="2560" height="1440" loading="lazy" alt="Caught Slacking! Office Boss Simulator cover art.">
                     <div class="genre">Comedy · Meta Quest <span class="coming">Coming soon</span></div>
-                    <h3>I am Boss VR</h3>
+                    <h3>Caught Slacking! Office Boss Simulator</h3>
                     <p>Patrol the office, spot employees pretending to work and go for a new high score. See how long the furniture survives when you pick up a bat.</p>
                     <div class="stores">
+                        <a href="https://www.meta.com/experiences/1596824700169707/" target="_blank" rel="noopener">Pre-order on Meta Horizon Store</a>
                         <a class="preview" href="https://www.youtube.com/watch?v=J1QqlBr1Fas" target="_blank" rel="noopener"><span class="play" aria-hidden="true"></span>Extended trailer</a>
                         <a href="mailto:talhagamedev01@gmail.com?subject=I%20am%20Boss%20VR%20inquiry">Contact studio</a>
                     </div>
@@ -212,10 +214,10 @@
 
     <dialog id="player" aria-labelledby="player-title">
         <div class="player-heading">
-            <h2 id="player-title">I am Boss VR · Extended trailer</h2>
+            <h2 id="player-title">Caught Slacking! Office Boss Simulator · Extended trailer</h2>
             <form method="dialog"><button type="submit" aria-label="Close video" autofocus>×</button></form>
         </div>
-        <iframe title="I am Boss VR extended trailer on YouTube" referrerpolicy="strict-origin-when-cross-origin"
+        <iframe title="Caught Slacking! Office Boss Simulator extended trailer on YouTube" referrerpolicy="strict-origin-when-cross-origin"
                 allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
         <a class="watch-direct" href="https://www.youtube.com/watch?v=J1QqlBr1Fas" target="_blank" rel="noopener">Watch on YouTube ↗</a>
     </dialog>
